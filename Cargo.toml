@@ -1,0 +1,63 @@
+[package]
+name = "wayapp"
+description = "A Wayland application wrapper using smithay-client-toolkit, supports currently just egui using wgpu"
+version = "0.1.2"
+license = "MIT"
+license-file = "LICENSE.txt"
+repository = "https://github.com/Ciantic/wayapp"
+homepage = "https://github.com/Ciantic/wayapp"
+edition = "2024"
+
+[lib]
+name = "iced_wayland"
+path = "src/lib.rs"
+
+
+[dependencies]
+smithay-client-toolkit = { version = "0.20.0", features = ["calloop"] }
+smithay-clipboard = "0.7"
+smol = "2.0.2"
+smol_str = "0.2"
+wayland-backend = { version = "0.3.11", features = ["client_system"] }
+wayland-client = "0.31.11"
+wayland-protocols = "0.32.9"
+wayland-protocols-wlr = "0.3.9"
+
+# iced_core = { git = "https://github.com/iced-rs/iced/"}
+# iced_futures = { git="https://github.com/iced-rs/iced/", features = ["smol"] }
+# iced_graphics = { git = "https://github.com/iced-rs/iced/" }
+# iced_renderer = { git = "https://github.com/iced-rs/iced/", features = ["wgpu", "tiny-skia", "wayland"] }
+# iced_runtime = { git = "https://github.com/iced-rs/iced/" }
+# iced_tiny_skia = { git = "https://github.com/iced-rs/iced/" }
+# iced_wgpu = { git = "https://github.com/iced-rs/iced/" }
+# iced_debug = { git = "https://github.com/iced-rs/iced/" }
+# iced_program = { git = "https://github.com/iced-rs/iced/" }
+# iced_widget = { git = "https://github.com/iced-rs/iced/", features = ["wgpu"] }
+
+
+iced_core = "0.14"
+iced_futures = { version="0.14", features = ["smol"] }
+iced_graphics = "0.14"
+iced_renderer = { version="0.14", features = ["wgpu", "tiny-skia", "wayland"] }
+iced_runtime = "0.14"
+iced_tiny_skia = "0.14"
+iced_wgpu = "0.14"
+iced_debug = "0.14"
+iced_program = "0.14"
+iced_widget = { version="0.14", features = ["wgpu"] }
+
+log = "0.4.28"
+rustc-hash = "2.1.1"
+raw-window-handle = "0.6"
+thiserror = "2.0.17"
+# tracing = "0.14"
+# window_clipboard = "0.14"
+# sysinfo = "0.14"
+# sysinfo.optional = true
+
+# [target.'cfg(target_os = "linux")'.dependencies]
+# mundy = "0.14"
+# mundy.optional = true
+
+[dev-dependencies]
+env_logger = "0.11.8"
